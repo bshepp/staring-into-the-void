@@ -65,7 +65,7 @@ A complete, tested, reproducible Python pipeline:
 - **12 publication-style figures** in `output/` from one
   `python run_phase1_methodology.py` invocation, plus dedicated
   promotion artifacts in `output/hero_*.png`.
-- MIT-licensed, citable (`CITATION.cff`).
+- Apache-2.0-licensed, citable (`CITATION.cff`).
 
 ## Dual-validation discipline
 
@@ -119,5 +119,5 @@ behaviour the discipline is designed to enforce.
 
 ## Contact
 
-Brian Sheppard · independent researcher · MIT-licensed code
+Brian Sheppard · independent researcher · Apache-2.0-licensed code
 GitHub: <https://github.com/bshepp/staring-into-the-void>

@@ -172,7 +172,7 @@ Cold-email or DM via mastodon.social / bluesky.app.
 > below the single-epoch detection threshold.
 >
 > **Deliverables.**
-> 1. Open-source production pipeline (MIT-licensed, ~6k LOC, 87 tests).
+> 1. Open-source production pipeline (Apache-2.0-licensed, ~6k LOC, 87 tests).
 > 2. Methodology paper validated on ZTF and DP1 (in preparation).
 > 3. Daily-cadence flagged-ensemble VOEvent / Kafka stream.
 > 4. Public dashboard with persistence-diagram time evolution.
@@ -193,7 +193,7 @@ Cold-email or DM via mastodon.social / bluesky.app.
 > apply persistent homology to ensembles of forced-photometry light
 > curves and recover populations classifiers cannot see.
 >
-> Code (MIT): github.com/bshepp/staring-into-the-void
+> Code (Apache-2.0): github.com/bshepp/staring-into-the-void
 > Paper: arxiv.org/abs/[number]
 > #LSST #astronomy #astrostats #topology
 

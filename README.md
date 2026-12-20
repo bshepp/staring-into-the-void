@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/bshepp/staring-into-the-void/actions/workflows/ci.yml/badge.svg)](https://github.com/bshepp/staring-into-the-void/actions/workflows/ci.yml)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![license](https://img.shields.io/badge/license-Apache_2.0-blue)](LICENSE)
 [![status](https://img.shields.io/badge/status-Phase%201%20methodology-orange)](docs/ROADMAP.md)
 
 Applies topological data analysis (persistent homology) to ensembles of
@@ -135,4 +135,4 @@ Zenodo DOI will be minted with the next tagged release.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+Apache-2.0 — see [`LICENSE`](LICENSE). Copyright 2026 Brian Sheppard.
