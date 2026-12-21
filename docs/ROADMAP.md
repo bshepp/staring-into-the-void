@@ -37,7 +37,7 @@ to a bug since diagnosed — real-data re-run pending (see M7).*
 
 ### M2. Reproducibility & citability
 
-- [x] `LICENSE` file at repo root (MIT).
+- [x] `LICENSE` file at repo root (Apache-2.0 since 2026-12-20, MIT before).
 - [x] `CITATION.cff` at repo root.
 - [ ] Lock dependencies — generate `requirements-lock.txt` via
   `pip-compile` (or `uv pip compile`) so reviewers regenerate figures
